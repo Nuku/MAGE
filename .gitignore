@@ -4,3 +4,4 @@
 # The GUT test add-on is installed locally (see tests/run_tests.sh)
 addons/gut/
 /packs
+*.import
